@@ -1,0 +1,8 @@
+{
+    "valid": true,
+    "fan_speed": 75,
+    "vert_fixed_angle": 90,
+    "vert_rotate_range": 15,
+    "horiz_fixed_angle": 90,
+    "horiz_rotate_range": 90
+}
